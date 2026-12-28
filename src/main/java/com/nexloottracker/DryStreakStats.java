@@ -1,11 +1,15 @@
 package com.nexloottracker;
 
-import lombok.Value;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import lombok.AllArgsConstructor;
 
-@Value
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 public class DryStreakStats
 {
-	int personalDry;
-	int teamDry;
-	String lastPersonalItem;
+	private int personalDry;
+	private int teamDry;
+	private String lastPersonalItem;
 }
